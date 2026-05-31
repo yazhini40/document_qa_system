@@ -1,0 +1,12 @@
+qdrant-client
+pypdf
+langchain
+langchain-qdrant
+langchain-community
+langchain-huggingface
+python-dotenv
+rank-bm25
+flashrank
+tiktoken
+sentence-transformers
+groq
